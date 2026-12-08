@@ -46,13 +46,13 @@ code8.html
         <table class="table" border="2" cellpadding="10" cellspacing="2" width="85%">
 
             <tr class="danger">
-                <th align="left">Time</th>
-                <th align="left">Monday</th>
-                <th align="left">Tuesday</th>
-                <th align="left">Wednesday</th>
-                <th align="left">Thursday</th>
-                <th align="left">Friday</th>
-                <th align="left">Saturday</th>
+                <th>Time</th>
+                <th>Monday</th>
+                <th>Tuesday</th>
+                <th>Wednesday</th>
+                <th>Thursday</th>
+                <th>Friday</th>
+                <th>Saturday</th>
             </tr>
 
             <tr class="success">
@@ -107,9 +107,9 @@ code8.html
         <table class="table" border="1" cellpadding="8" cellspacing="2" width="85%">
 
             <tr class="danger">
-                <th align="left">S.No</th>
-                <th align="left">Subject Code</th>
-                <th align="left">Subject Name</th>
+                <th>S.No</th>
+                <th>Subject Code</th>
+                <th>Subject Name</th>
             </tr>
 
             <tr class="success">
